@@ -19,4 +19,5 @@ relating to meaning in language or logic.
 
 - Tap: select and speak
 - Double tap: activate
-- Swipe right: select and speak the next element Three finger swipe: scroll
+- Swipe right: select and speak the next element
+- Three finger swipe: scroll

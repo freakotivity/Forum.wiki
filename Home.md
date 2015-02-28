@@ -2,4 +2,4 @@
 
 #### Freakotivity Project Wikis
 [freakotivity/Drag-Done/wiki](https://github.com/freakotivity/Drag-Done/wiki)
-[freakotivity/DragAndDone/wiki](https://github.com/freakotivity/DragAndDone/wiki/0-Index) - may have reached a dead end.
+[freakotivity/DragAndDone/wiki](https://github.com/freakotivity/DragAndDone/wiki/0-Index)

@@ -15,3 +15,8 @@ relating to meaning in language or logic.
 
 [dev apple iOS Accessibility search results](https://developer.apple.com/search/?q=accessibility&platform=iOS)
 
+### VoiceOver cheat sheet
+
+- Tap: select and speak
+- Double tap: activate
+- Swipe right: select and speak the next element Three finger swipe: scroll

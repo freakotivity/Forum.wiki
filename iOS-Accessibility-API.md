@@ -42,12 +42,15 @@ Audit with VoiceOver:
 
 ### Basic Accessibility API
 
+###### Tells a view if this element is visible to VoiceOver
+
 `@property(nonatomic) BOOL isAccessibilityElement;`
 
 Return YES to make a view visible to an assistive technology
 
 Default is YES for controls and labels
 
+###### gives the Accessibility Element a Label to be read by VoiceOver
 
 `@property(nonatomic, copy) NSString *accessibilityLabel;`
 

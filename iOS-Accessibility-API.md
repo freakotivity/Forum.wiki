@@ -15,9 +15,64 @@ relating to meaning in language or logic.
 
 [dev apple iOS Accessibility search results](https://developer.apple.com/search/?q=accessibility&platform=iOS)
 
+### Visual Accommodations API
+
+`BOOL UIAccessibilityIsBoldTextEnabled();`
+
+`BOOL UIAccessibilityIsReduceTransparencyEnabled();`
+
+`BOOL UIAccessibilityDarkerSystemColorsEnabled();`
+
+`BOOL UIAccessibilityIsReduceMotionEnabled();`
+
+### Semantic Accessibility Audit
+
+Most is built into iOS
+
+Audit with VoiceOver:
+- Can VoiceOver speak everything?
+- Can VoiceOver do everything?
+
 ### VoiceOver cheat sheet
 
 - Tap: select and speak
 - Double tap: activate
 - Swipe right: select and speak the next element
 - Three finger swipe: scroll
+
+### Basic Accessibility API
+
+`@property(nonatomic) BOOL isAccessibilityElement;`
+
+Return YES to make a view visible to an assistive technology
+
+Default is YES for controls and labels
+
+
+`@property(nonatomic, copy) NSString *accessibilityLabel;`
+
+Return a description of the view
+
+Spoken by VoiceOver
+
+##### Code
+
+`view.isAccessibilityElement = YES;`
+
+`view.accessibilityLabel = @"Profile photo";`
+
+### Accessibility Actions
+
+`- (BOOL)accessibilityActivate;`
+
+Provide a default action for views requiring a specific gesture
+
+### Accessibility Notifications
+
+Notify assistive technology of a change
+
+`UIAccessibilityLayoutChangedNotification`
+
+`UIAccessibilityPostNotification(UIAccessibilityLayoutChangedNotification, nil);`
+
+

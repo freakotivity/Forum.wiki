@@ -24,6 +24,8 @@
 
 [2015-02-24-Bugga-om-eller-fixa-bugger](https://github.com/freakotivity/DragAndDone/wiki/2015-02-24-Bugga-om-eller-fixa-bugger)
 
+[2015-03-07-Minutes-of-Meeting](https://github.com/freakotivity/Forum/wiki/2015-03-07---Minutes-of-Meeting)
+
 ##### Code Studies
 
 [iOS-Accessibility-API](https://github.com/freakotivity/Forum/wiki/iOS-Accessibility-API)
